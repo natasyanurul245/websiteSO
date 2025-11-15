@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>delete Mahasiswa </title>
+</head>
+<body>
+    <h1>Hapus Mahasiswa</h1>
+
+    <p>Apakah Anda yakin ingin menghapus data berikut?</p>
+    <ul>
+        <li><strong>ID:</strong> {{ mhs.id }}</li>
+        <li><strong>Nama:</strong> {{ mhs.nama }}</li>
+        <li><strong>Jurusan:</strong> {{ mhs.jurusan }}</li>
+    </ul>
+
+    <form method="post" action="{{ url_for('delete_mahasiswa', id=mhs.id) }}">
+        <input type="submit" value="delete">
+        <a href="{{ url_for('index') }}">Batal</a>
+    </form>
+</body>
+</html>

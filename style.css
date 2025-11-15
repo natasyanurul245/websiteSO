@@ -1,0 +1,59 @@
+/* Warna latar seluruh halaman */
+body {
+    background-color: #d91452; /* Abu-abu terang */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Gaya umum tabel */
+.table {
+    border-collapse: collapse;
+}
+
+/* Header tabel (thead) */
+.table thead tr {
+    background-color: #121010; /* Abu-abu gelap */
+    color: #331491;            /* Putih untuk teks */
+    font-size: 1.1rem;
+}
+
+/* Isi baris tabel (tbody) */
+.table tbody tr {
+    background-color: #a84646; /* Putih */
+    color: #cb3c15;            /* Hitam gelap */
+    transition: background-color 0.3s;
+}
+
+/* Hover efek saat diarahkan */
+.table tbody tr:hover {
+    background-color: hsl(334, 44%, 51%); /* Hijau muda */
+    color: #0c4128;            /* Hijau gelap */
+}
+
+/* Sel tabel (baik <td> maupun <th>) */
+.table th, .table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #063a6e;
+}
+
+/* Kolom Nama dengan warna khusus */
+.table td:nth-child(2) {
+    background-color: #988916; /* Kuning lembut */
+    color: hsl(354, 84%, 36%);
+}
+
+/* Kolom Aksi (tombol Edit / Hapus) */
+.table td:last-child a {
+    font-weight: bold;
+    color: rgb(8, 115, 151);
+}
+
+.btn-warning {
+    background-color: #07ff77;
+    border: none;
+}
+
+.btn-danger {
+    background-color: #c20b1d;
+    border: none;
+}
